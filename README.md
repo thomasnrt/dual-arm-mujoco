@@ -93,8 +93,6 @@ the CAD.
 
 Tested on Linux with Python 3.13, MuJoCo 4.2, NumPy 2.6 and SciPy 1.18.
 
-> The CAD files (`cad/`, `robot/`, `scene.xml`) are not in the repository yet, and the simulation
-> needs them to run.
 
 ```bash
 python3 -m venv .venv
