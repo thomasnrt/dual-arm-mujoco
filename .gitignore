@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# outputs
+results/
+plan.csv
+
+# CAD and the files generated from it (not published yet)
+cad/
+robot/
+scene.xml

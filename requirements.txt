@@ -1,0 +1,9 @@
+mujoco
+numpy
+scipy
+matplotlib
+imageio
+imageio-ffmpeg
+pillow
+# optional, only to rebuild the robot model from the STEP file:
+# cadquery-ocp
